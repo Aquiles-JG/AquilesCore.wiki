@@ -9,6 +9,49 @@ Welcome to the AquilesCore wiki!
 > Opinion offset
 <p>In vanilla, beauty moves in a scale of 4(+/-), but the opinion offset is capped at 2. Now it is uncapped at 3(+/-), so the limits for opinion offsets are set in 60/-60. In addition, ugly pawns won't hate each other. The opinion offset between ugly pawns is always zero, no matter the negative value. Convenient for certain xenotypes.</p>
 
+### **Biome Condition**
+<p>A modExtension that allows to tweak the mineableScatterCommonality of ores and stones in each biome separately. Also, it can restrict the resource to tiles with special features like coasts or caves. If the final result for a biome is ≤0, it won't spawn at all. For example, in Aquiles Alchemy coral reefs are impossible to find in cold biomes and only spawn in coastal tiles.
+
+    <ThingDef ParentName="RockBase">
+      <defName>Aq_MineableCoral</defName>
+      <label>coral reef</label>
+      <description>Rock containing bits of coral colonies.</description>
+      <graphicData>
+        <texPath>Things/Building/Linked/RockFlecked_Atlas</texPath>
+        <graphicClass>Graphic_Single</graphicClass>
+        <shaderType>CutoutComplex</shaderType>
+        <color>(252,90,80)</color>
+        <colorTwo>(97,125,72)</colorTwo>
+      </graphicData>
+      <statBases>
+        <MaxHitPoints>1200</MaxHitPoints>
+      </statBases>
+      <building>
+        <isResourceRock>true</isResourceRock>
+        <mineableThing>Aq_RoughCoral</mineableThing>
+        <mineableYield>40</mineableYield>
+        <mineableScatterCommonality>0.02</mineableScatterCommonality>
+        <mineableScatterLumpSizeRange>3~6</mineableScatterLumpSizeRange>
+        <veinMineable>true</veinMineable>
+      </building>
+      <modExtensions>
+        <li Class="BiomeCondition.MineableExtension">
+            <adjustToMineableScatterCommonality>
+              <TropicalRainforest>0.00975</TropicalRainforest>
+              <TropicalSwamp>0.00975</TropicalSwamp>
+              <AridShrubland>0.013</AridShrubland>
+              <BorealForest>-0.02</BorealForest>
+              <Tundra>-0.02</Tundra>
+              <IceSheet>-0.02</IceSheet>
+	      <SeaIce>-0.02</SeaIce>
+	      <GlacialPlain MayRequire="Ludeon.RimWorld.Odyssey">-0.02</GlacialPlain>
+            </adjustToMineableScatterCommonality>
+            <onlyCoasts>true</onlyCoasts>
+            <onlyCaves>false</onlyCaves>
+        </li>
+      </modExtensions>
+    </ThingDef>
+
 ### **Fuel Power**
 <p>An optional new statBases for anything you might use as fuel, because it shouldn't be the same to fuel a furnace with wood or chemfuel, for instance. It is a multiplier to make some fuels last longer. It can be patched into vanilla resources or directly into new modded ones. Here is an example:</p>
 
