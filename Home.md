@@ -28,6 +28,6 @@ An optional new statBase for anything you might use as fuel, because it shoudln'
 ### **MouseOver Utility**
 Anywhere your mouse pointer might be, it will tell the exact coordinates on the lower left corner of the screen.
 
-<img width="250" height="243" alt="MouseOver" src="https://github.com/user-attachments/assets/a2bec13b-cf1a-4b4a-bfec-8329d3dfcd51" />
+<img width="215" height="165" alt="MouseOver" src="https://github.com/user-attachments/assets/a2bec13b-cf1a-4b4a-bfec-8329d3dfcd51" />
 
 <p>(to be continued...)</p>
