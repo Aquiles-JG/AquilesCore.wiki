@@ -159,52 +159,6 @@
       </modExtensions>
     </ThingDef>
 
-<p>The conditions set here are self-explanatory. Note that the guaranteeFirstProduct is commented out because "False" is the default value. It is here only for the benefit of the example. After setting up the resource, the next step is to create a proper recipe. Here is another example from Aquiles Alchemy:</p>
-
-    <RecipeDef>
-      <defName>Aq_ExtractMetal_Slag</defName>
-      <label>smelt metals from unknown slags</label>
-      <description>Use heat and strong electromagnets to extract metals from mysterious slag chunks.</description>
-      <jobString>Smelting metals from unknown slag.</jobString>
-      <workAmount>480</workAmount>
-      <workSpeedStat>SmeltingSpeed</workSpeedStat>
-      <effectWorking>Smelt</effectWorking>
-      <soundWorking>Recipe_Smelt</soundWorking>
-      <recipeUsers>
-        <li>Aq_PlasmaSmelter</li>
-        <li>ElectricSmelter</li>
-      </recipeUsers>
-      <ingredients>
-        <li>
-          <filter>
-            <thingDefs>
-              <li>Aq_MetalSlag</li>
-              <li>Aq_SpacerSlag</li>
-              <li>Aq_MedicalSlag</li>
-            </thingDefs>
-          </filter>
-          <count>1</count>
-        </li>
-      </ingredients>
-      <specialProducts>
-        <li>Smelted</li>
-      </specialProducts>
-      <fixedIngredientFilter>
-        <thingDefs>
-          <li>Aq_MetalSlag</li>
-          <li>Aq_SpacerSlag</li>
-          <li>Aq_MedicalSlag</li>
-        </thingDefs>
-      </fixedIngredientFilter>
-      <defaultIngredientFilter>
-        <thingDefs>
-          <li>Aq_MetalSlag</li>
-          <li>Aq_SpacerSlag</li>
-          <li>Aq_MedicalSlag</li>
-        </thingDefs>
-      </defaultIngredientFilter>
-    </RecipeDef>
-
-<p>A recipe can be made for a single resource or several, but always with the specialProducts field in order to work.</p>
+<p>The conditions set here are self-explanatory. Note that the guaranteeFirstProduct is commented out because "False" is the default value. It is here only for the benefit of the example. After setting up the resource, the next step is to create a proper recipe, always with a specialProducts field in order to work.</p>
 
 <p>(to be continued...)</p>
