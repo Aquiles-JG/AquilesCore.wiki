@@ -27,6 +27,48 @@ Welcome to the AquilesCore wiki!
 <img width="215" height="165" alt="FuelUI" src="https://github.com/user-attachments/assets/7f006206-1516-4d4f-ac91-788087ba4998" />
 <p>NOTE: The blue background is from RimThemes mod.</p>
 
+### **IngredientValueGetter_Mass**
+<p>A IngredientValueGetterClass that allows recipes to count the total mass of ingredients instead of nutrition or a thing count. Especially indicated for bulk recipes in cooking or cremation. Here is an example from Aquiles Alchemy to cremate corpses into compost:</p>
+
+    <RecipeDef ParentName="Aq_CremateBase">
+      <defName>Aq_CompostCorpse</defName>
+      <label>burn corpse for compost</label>
+      <description>Cremate a corpse into compost.</description>
+      <workAmount>450</workAmount>
+      <allowMixingIngredients>true</allowMixingIngredients>
+      <ingredientValueGetterClass>AquilesCore.IngredientValueGetter_Mass</ingredientValueGetterClass>
+      <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Corpses</li>
+          </categories>
+        </filter>
+        <count>50</count>
+      </li>
+      </ingredients>
+      <products>
+        <RawCompost>5</RawCompost>
+      </products>
+      <fixedIngredientFilter>
+        <categories>
+          <li>Corpses</li>
+        </categories>
+        <disallowedCategories>
+          <li>CorpsesMechanoid</li>
+        </disallowedCategories>
+      </fixedIngredientFilter>
+      <defaultIngredientFilter>
+        <categories>
+          <li>CorpsesHumanlike</li>
+        </categories>
+        <specialFiltersToAllow>
+          <li>AllowCorpsesColonist</li>
+          <li>AllowCorpsesStranger</li>
+        </specialFiltersToAllow>
+      </defaultIngredientFilter>
+    </RecipeDef>
+
 ### **MouseOver Utility**
 <p>Anywhere your mouse pointer might be, it will tell the exact coordinates on the lower left corner of the screen.</p>
 
