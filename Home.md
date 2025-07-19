@@ -28,7 +28,7 @@ Welcome to the AquilesCore wiki!
 <p>NOTE: The blue background is from RimThemes mod.</p>
 
 ### **IngredientValueGetter_Mass**
-<p>A IngredientValueGetterClass that allows recipes to count the total mass of ingredients instead of nutrition or a thing count. Especially indicated for bulk recipes in cooking or cremation. Here is an example from Aquiles Alchemy to cremate corpses into compost:</p>
+<p>A IngredientValueGetterClass that allows recipes to count the total mass of ingredients instead of nutrition or a thing count. Especially indicated for bulk recipes in cooking or cremation. Here is an example from Aquiles Alchemy to cremate all kinds of corpses into compost:</p>
 
     <RecipeDef ParentName="Aq_CremateBase">
       <defName>Aq_CompostCorpse</defName>
@@ -70,7 +70,7 @@ Welcome to the AquilesCore wiki!
     </RecipeDef>
 
 ### **MouseOver Utility**
-<p>Anywhere your mouse pointer might be, it will tell the exact coordinates on the lower left corner of the screen.</p>
+<p>Anywhere your mouse pointer might be, it will tell the exact coordinates on the lower left corner of the screen. A little QoL feature.</p>
 
 <img width="215" height="165" alt="MouseOver" src="https://github.com/user-attachments/assets/a2bec13b-cf1a-4b4a-bfec-8329d3dfcd51" />
 
