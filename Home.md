@@ -82,7 +82,7 @@ Welcome to the AquilesCore wiki!
 <p>NOTE: It will only protect the tile covered by that floor. The infestation could still be triggered by adjacent non-protected tiles.</p>
 
 ### **Smeltable Extension**
-<p> A modExtension that allows multiple products when smelting a resource. The yield is randomly selected from a list where a main product can be tagged. Useful for slags or ore smelting. First, the resource must have a smeltProducts field to provide a list of possible yields and also a modExtensions to set the conditions. Here is an example from Aquiles Alchemy, a warwalker slag that can be found in debris or deconstructing some ancient junk:</p>
+<p> A modExtension that allows multiple products when smelting a resource. The yield is randomly selected from a list where a first mandatory product can be set. Useful for slags or ore smelting. First, the resource must have a smeltProducts field to provide a list of possible yields and also a modExtensions to set the conditions. Here is an example from Aquiles Alchemy, a warwalker slag that can be found in debris or deconstructing some ancient junk:</p>
 
     <ThingDef ParentName="ChunkBase">
       <defName>Aq_SpacerSlag</defName>
