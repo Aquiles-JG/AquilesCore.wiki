@@ -4,13 +4,13 @@ Welcome to the AquilesCore wiki!
 **AquilesCore** is a framework I created for my mods, but hopefully it could also help other modders with their own creations.
 ## Here are the features included:
 ### **Fuel UI**
-A new UI for any refuelable building (vanilla or modded) that allows to choose a particular fuel and provides extra information, like an icon of what is fueling the building at that moment or some QoL improvements like the possibility of reducing the search radius for performance or setting a lower limit to force refuelling before the fuel is completely spent. Convenient for power buildings, for example.
+<p>A new UI for any refuelable building (vanilla or modded) that allows to choose a particular fuel and provides extra information, like an icon of what is fueling the building at that moment or some QoL improvements like the possibility of reducing the search radius for performance or setting a lower limit to force refuelling before the fuel is completely spent. Convenient for power buildings, for example.</p>
 
 <img width="215" height="165" alt="FuelUI" src="https://github.com/user-attachments/assets/7f006206-1516-4d4f-ac91-788087ba4998" />
 <p>NOTE: The blue background is from the RimThemes mod.</p>
 
 > ### **Fuel Power**
-An optional new statBase for anything you might use as fuel, because it shoudln't be the same to fuel a furnace with wood or coal, for instance. A multiplier to make some fuels last longer. It can be patched into vanilla resources or directly into your own. Here is an example:
+An optional new statBase for anything you might use as fuel, because it shoudln't be the same to fuel a furnace with wood or coal, for instance. A multiplier to make some fuels last longer. It can be patched into vanilla resources or directly into new modded ones. Here is an example:
 
 `<Operation Class="PatchOperationAdd">`
 
