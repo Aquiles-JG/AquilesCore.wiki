@@ -1,8 +1,8 @@
 Welcome to the AquilesCore wiki!
-<img width="420" height="220" alt="preview" src="https://github.com/user-attachments/assets/1460cc91-5c1c-42a2-b395-5e08ab7b5b2c" />
+<img width="640" height="335" alt="preview" src="https://github.com/user-attachments/assets/39a49a5c-f200-4e4b-8c0c-cc95570f0994" />
 
 **AquilesCore** is a framework for my mods, but hopefully it could also help other modders with their own creations.
-## Here are the features included:
+## Features
 ### **Beauty (Pawn)**
 <p>It always bothered me how little beauty matters in Rimworld, but I tried to stay away from overpowered mods. Now, the beauty of a pawn wil affect the following stats: Social Impact, Negotation Ability, Conversion Power and TradePriceImprovement, but in a balanced way. Every point of beauty will increase (or decrease if negative) as much as one extra point in Social, which is the relevant skill for all four. Therefore, a beautiful pawn (Beauty: 2) with 8 in Social will have the same bonuses as an ordinary pawn (Beauty: 0) with 10 in Social, for example.</p>
 
@@ -24,7 +24,7 @@ Welcome to the AquilesCore wiki!
 ### **Fuel UI**
 <p>A new UI for any refuelable building (vanilla or modded) that allows to choose a particular fuel and provides extra information, like an icon of what is fueling the building at that moment or some QoL improvements like the possibility of reducing the search radius for better performance or setting a lower limit to force refuelling before it is completely spent. Convenient for crucial power buildings, for example.</p>
 
-<img width="215" height="165" alt="FuelUI" src="https://github.com/user-attachments/assets/7f006206-1516-4d4f-ac91-788087ba4998" />
+<img width="640" height="335" alt="FuelUI" src="https://github.com/user-attachments/assets/7f006206-1516-4d4f-ac91-788087ba4998" />
 <p>NOTE: The blue background is from RimThemes mod.</p>
 
 ### **IngredientValueGetter_Mass**
@@ -71,7 +71,7 @@ Welcome to the AquilesCore wiki!
 ### **MouseOver Utility**
 <p>Anywhere your mouse pointer might be, it will tell the exact coordinates on the lower left corner of the screen. A little QoL feature.</p>
 
-<img width="215" height="165" alt="MouseOver" src="https://github.com/user-attachments/assets/a2bec13b-cf1a-4b4a-bfec-8329d3dfcd51" />
+<img width="640" height="335" alt="MouseOver" src="https://github.com/user-attachments/assets/a2bec13b-cf1a-4b4a-bfec-8329d3dfcd51" />
 
 ### **Prevents Infestation**
 <p> A modExtension that will make any terrain impervious to infestations or any other event that uses the vanilla infestation mechanic. Especially indicated for vault floors. Just add the following to a TerrainDef:</p>
@@ -80,4 +80,7 @@ Welcome to the AquilesCore wiki!
          <li Class="AquilesCore.PreventsInfestation"></li>
      </modExtensions>
 <p>NOTE: It will only protect the tile covered by that floor. The infestation could still be triggered by adjacent non-protected tiles.</p>
+
+### **Smeltable Extension**
+<p> A modExtension that allows multiple products when smelting a resource. The yield is randomly selected from a list where a main product can be marked. Useful for slags or ore smelting.</p>
 <p>(to be continued...)</p>
