@@ -34,7 +34,6 @@ Welcome to the AquilesCore wiki!
       <defName>Aq_CompostCorpse</defName>
       <label>burn corpse for compost</label>
       <description>Cremate a corpse into compost.</description>
-      <workAmount>450</workAmount>
       <allowMixingIngredients>true</allowMixingIngredients>
       <ingredientValueGetterClass>AquilesCore.IngredientValueGetter_Mass</ingredientValueGetterClass>
       <ingredients>
