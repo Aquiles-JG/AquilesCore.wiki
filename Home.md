@@ -10,7 +10,7 @@ Welcome to the AquilesCore wiki!
 <p>NOTE: The blue background is from RimThemes mod.</p>
 
 > ### **Fuel Power**
-An optional new statBases for anything you might use as fuel, because it shouldn't be the same to fuel a furnace with wood or chemfuel, for instance. It is a multiplier to make some fuels last longer. It can be patched into vanilla resources or directly into new modded ones. Here is an example:
+<p>An optional new statBases for anything you might use as fuel, because it shouldn't be the same to fuel a furnace with wood or chemfuel, for instance. It is a multiplier to make some fuels last longer. It can be patched into vanilla resources or directly into new modded ones. Here is an example:</p>
 
 `<Operation Class="PatchOperationAdd">`
 
@@ -26,7 +26,7 @@ An optional new statBases for anything you might use as fuel, because it shouldn
 <p>Working together with the Fuel UI it will provide more information. Resources with a FuelPower higher than 1 will be highlighted in green (see picture above) or if lower than 1, they will be shown in red.</p>
 
 ### **MouseOver Utility**
-Anywhere your mouse pointer might be, it will tell the exact coordinates on the lower left corner of the screen.
+<p>Anywhere your mouse pointer might be, it will tell the exact coordinates on the lower left corner of the screen.</p>
 
 <img width="215" height="165" alt="MouseOver" src="https://github.com/user-attachments/assets/a2bec13b-cf1a-4b4a-bfec-8329d3dfcd51" />
 
