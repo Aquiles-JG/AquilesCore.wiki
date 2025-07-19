@@ -3,20 +3,22 @@ Welcome to the AquilesCore wiki!
 
 **AquilesCore** is a framework for my mods, but hopefully it could also help other modders with their own creations.
 ## Here are the features included:
+### **Beauty (Pawn)**
+<p>It always bothered me how little beauty matters in Rimworld, but I tried to stay away from overpowered mods. Now, the beauty of a pawn wil affect the following stats: Social Impact, Negotation Ability, Conversion Power and TradePriceImprovement, but in a balanced way. Every point of beauty will increase (or decrease if negative) as much as one extra point in Social, which is the relevant skill for all four. Therefore, a beautiful pawn (Beauty: 2) with 8 in Social will have the same bonuses as an ordinary pawn (Beauty: 0) with 10 in Social, for example.</p>
+
+> Opinion offset
+<p>In vanilla, beauty moves in a scale of 4(+/-), but the opinion offset is capped at 2. Now it is uncapped at 3(+/-), so the limits for opinion offsets are set in 60/-60. Also, ugly pawns won't hate each other. The opinion offset between ugly pawns is always zero, no matter the negative value.</p>
+
 ### **Fuel Power**
 <p>An optional new statBases for anything you might use as fuel, because it shouldn't be the same to fuel a furnace with wood or chemfuel, for instance. It is a multiplier to make some fuels last longer. It can be patched into vanilla resources or directly into new modded ones. Here is an example:</p>
 
        <Operation Class="PatchOperationAdd">
-
        <xpath>/Defs/ThingDef[defName="Chemfuel"]/statBases</xpath>
-
        <value>
-
            <Aq_FuelPower>1.35</Aq_FuelPower>
-
        </value>
-
        </Operation>
+
 <p>Working together with the Fuel UI it will provide more information. Resources with a FuelPower higher than 1 will be highlighted in green (see picture below) or if lower than 1, they will be shown in red.</p>
 
 ### **Fuel UI**
@@ -30,7 +32,7 @@ Welcome to the AquilesCore wiki!
 
 <img width="215" height="165" alt="MouseOver" src="https://github.com/user-attachments/assets/a2bec13b-cf1a-4b4a-bfec-8329d3dfcd51" />
 
-### **Prevents Infestations**
+### **Prevents Infestation**
 <p> A modExtension that will make any terrain impervious to infestations or any other event that uses the vanilla infestation mechanic. Especially indicated for vault floors. Just add the following to a TerrainDef:</p>
 
      <modExtensions>
