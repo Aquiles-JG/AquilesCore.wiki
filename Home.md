@@ -7,7 +7,7 @@ Welcome to the AquilesCore wiki!
 <p>It always bothered me how little beauty matters in Rimworld, but I tried to stay away from overpowered mods. Now, the beauty of a pawn wil affect the following stats: Social Impact, Negotation Ability, Conversion Power and TradePriceImprovement, but in a balanced way. Every point of beauty will increase (or decrease if negative) as much as one extra point in Social, which is the relevant skill for all four. Therefore, a beautiful pawn (Beauty: 2) with 8 in Social will have the same bonuses as an ordinary pawn (Beauty: 0) with 10 in Social, for example.</p>
 
 > Opinion offset
-<p>In vanilla, beauty moves in a scale of 4(+/-), but the opinion offset is capped at 2. Now it is uncapped at 3(+/-), so the limits for opinion offsets are set in 60/-60. Also, ugly pawns won't hate each other. The opinion offset between ugly pawns is always zero, no matter the negative value.</p>
+<p>In vanilla, beauty moves in a scale of 4(+/-), but the opinion offset is capped at 2. Now it is uncapped at 3(+/-), so the limits for opinion offsets are set in 60/-60. In addition, ugly pawns won't hate each other. The opinion offset between ugly pawns is always zero, no matter the negative value. Convenient for certain xenotypes.</p>
 
 ### **Fuel Power**
 <p>An optional new statBases for anything you might use as fuel, because it shouldn't be the same to fuel a furnace with wood or chemfuel, for instance. It is a multiplier to make some fuels last longer. It can be patched into vanilla resources or directly into new modded ones. Here is an example:</p>
@@ -22,7 +22,7 @@ Welcome to the AquilesCore wiki!
 <p>Working together with the Fuel UI it will provide more information. Resources with a FuelPower higher than 1 will be highlighted in green (see picture below) or if lower than 1, they will be shown in red.</p>
 
 ### **Fuel UI**
-<p>A new UI for any refuelable building (vanilla or modded) that allows to choose a particular fuel and provides extra information, like an icon of what is fueling the building at that moment or some QoL improvements like the possibility of reducing the search radius for better performance or setting a lower limit to force refuelling before it is completely spent. Convenient for important power buildings, for example.</p>
+<p>A new UI for any refuelable building (vanilla or modded) that allows to choose a particular fuel and provides extra information, like an icon of what is fueling the building at that moment or some QoL improvements like the possibility of reducing the search radius for better performance or setting a lower limit to force refuelling before it is completely spent. Convenient for crucial power buildings, for example.</p>
 
 <img width="215" height="165" alt="FuelUI" src="https://github.com/user-attachments/assets/7f006206-1516-4d4f-ac91-788087ba4998" />
 <p>NOTE: The blue background is from RimThemes mod.</p>
