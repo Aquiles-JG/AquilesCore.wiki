@@ -3,31 +3,38 @@ Welcome to the AquilesCore wiki!
 
 **AquilesCore** is a framework for my mods, but hopefully it could also help other modders with their own creations.
 ## Here are the features included:
+### **Fuel Power**
+<p>An optional new statBases for anything you might use as fuel, because it shouldn't be the same to fuel a furnace with wood or chemfuel, for instance. It is a multiplier to make some fuels last longer. It can be patched into vanilla resources or directly into new modded ones. Here is an example:</p>
+
+       <Operation Class="PatchOperationAdd">
+
+       <xpath>/Defs/ThingDef[defName="Chemfuel"]/statBases</xpath>
+
+       <value>
+
+           <Aq_FuelPower>1.35</Aq_FuelPower>
+
+       </value>
+
+       </Operation>
+<p>Working together with the Fuel UI it will provide more information. Resources with a FuelPower higher than 1 will be highlighted in green (see picture below) or if lower than 1, they will be shown in red.</p>
+
 ### **Fuel UI**
 <p>A new UI for any refuelable building (vanilla or modded) that allows to choose a particular fuel and provides extra information, like an icon of what is fueling the building at that moment or some QoL improvements like the possibility of reducing the search radius for better performance or setting a lower limit to force refuelling before it is completely spent. Convenient for important power buildings, for example.</p>
 
 <img width="215" height="165" alt="FuelUI" src="https://github.com/user-attachments/assets/7f006206-1516-4d4f-ac91-788087ba4998" />
 <p>NOTE: The blue background is from RimThemes mod.</p>
 
-> ### **Fuel Power**
-<p>An optional new statBases for anything you might use as fuel, because it shouldn't be the same to fuel a furnace with wood or chemfuel, for instance. It is a multiplier to make some fuels last longer. It can be patched into vanilla resources or directly into new modded ones. Here is an example:</p>
-
-`<Operation Class="PatchOperationAdd">`
-
-   `<xpath>/Defs/ThingDef[defName="Chemfuel"]/statBases</xpath>`
-
-   `<value>`
-
-	<Aq_FuelPower>1.35</Aq_FuelPower>
-
-   `</value>`
-
-`</Operation>`
-<p>Working together with the Fuel UI it will provide more information. Resources with a FuelPower higher than 1 will be highlighted in green (see picture above) or if lower than 1, they will be shown in red.</p>
-
 ### **MouseOver Utility**
 <p>Anywhere your mouse pointer might be, it will tell the exact coordinates on the lower left corner of the screen.</p>
 
 <img width="215" height="165" alt="MouseOver" src="https://github.com/user-attachments/assets/a2bec13b-cf1a-4b4a-bfec-8329d3dfcd51" />
 
+### **Prevents Infestations**
+<p> A modExtension that will make any terrain impervious to infestations or any other event that uses the vanilla infestation mechanic. Especially indicated for vault floors. Just add the following to a TerrainDef:</p>
+
+     <modExtensions>
+         <li Class="AquilesCore.PreventsInfestation"></li>
+     </modExtensions>
+<p>NOTE: It will only protect the tile covered by that floor. The infestation could still be triggered by adjacent non-protected tiles.</p>
 <p>(to be continued...)</p>
