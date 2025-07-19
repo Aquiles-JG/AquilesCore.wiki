@@ -24,3 +24,4 @@ An optional new statBase for anything you might use as fuel, because it shoudln'
 
 `</Operation>`
 <p>Working together with the Fuel UI it will provide more extra information. Resources with a FuelPower higher than 1 will be highlighted in green (see picture above) or if lower than 1, they will be shown in red.</p>
+<p>(to be continued...)</p>
