@@ -82,5 +82,86 @@ Welcome to the AquilesCore wiki!
 <p>NOTE: It will only protect the tile covered by that floor. The infestation could still be triggered by adjacent non-protected tiles.</p>
 
 ### **Smeltable Extension**
-<p> A modExtension that allows multiple products when smelting a resource. The yield is randomly selected from a list where a main product can be marked. Useful for slags or ore smelting.</p>
+<p> A modExtension that allows multiple products when smelting a resource. The yield is randomly selected from a list where a main product can be tagged. Useful for slags or ore smelting. First, the resource must have a smeltProducts field to provide a list of possible yields and also a modExtensions to set the conditions. Here is an example from Aquiles Alchemy, a warwalker slag that can be found in debris or deconstructing some ancient junk:</p>
+
+    <ThingDef ParentName="ChunkBase">
+      <defName>Aq_SpacerSlag</defName>
+      <label>warwalker slag chunk</label>
+      <description>A metallic chunk apparently from a space warship. While it's useless in its current form, it can be smelted to recover small amounts of various metals.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt; This special slag provides with the same amount of resources than a steel slag chunk, but a random outcome among different metals, all generally used in military buildings; e.g. plasteel, titanium, etc.</description>
+      <graphicData>
+        <texPath>Things/Item/Chunks/SpacerSlag</texPath>
+        <graphicClass>Graphic_Random</graphicClass>
+      </graphicData>
+      <statBases>
+        <Mass>8</Mass>
+      </statBases>
+      <smeltable>true</smeltable>
+      <soundDrop>ChunkSlag_Drop</soundDrop>
+      <thingCategories>
+        <li>Chunks</li>
+      </thingCategories>
+      <smeltProducts>
+        <Aq_Lead>5</Aq_Lead>
+        <Aq_Graphite>5</Aq_Graphite>
+        <Aq_Titanium>5</Aq_Titanium>
+        <Uranium>5</Uranium>
+        <Plasteel>5</Plasteel>
+      </smeltProducts>
+      <modExtensions>
+	  <li Class="AquilesCore.SmeltableExtension">
+	    <randomSmeltProductsCount>3</randomSmeltProductsCount>
+	    <allowDuplicateItems>True</allowDuplicateItems>
+        <!--guaranteeFirstProduct>False</guaranteeFirstProduct-->
+	  </li>
+      </modExtensions>
+    </ThingDef>
+
+<p>The conditions set here are self-explanatory. Note that the guaranteeFirstProduct is commented out because "False" is the default value. It is here only for the benefit of the example. After setting up the resource, the next step is to create a proper recipe. Here is another example from Aquiles Alchemy:</p>
+
+    <RecipeDef>
+      <defName>Aq_ExtractMetal_Slag</defName>
+      <label>smelt metals from unknown slags</label>
+      <description>Use heat and strong electromagnets to extract metals from mysterious slag chunks.</description>
+      <jobString>Smelting metals from unknown slag.</jobString>
+      <workAmount>480</workAmount>
+      <workSpeedStat>SmeltingSpeed</workSpeedStat>
+      <effectWorking>Smelt</effectWorking>
+      <soundWorking>Recipe_Smelt</soundWorking>
+      <recipeUsers>
+        <li>Aq_PlasmaSmelter</li>
+        <li>ElectricSmelter</li>
+      </recipeUsers>
+      <ingredients>
+        <li>
+          <filter>
+            <thingDefs>
+              <li>Aq_MetalSlag</li>
+              <li>Aq_SpacerSlag</li>
+              <li>Aq_MedicalSlag</li>
+            </thingDefs>
+          </filter>
+          <count>1</count>
+        </li>
+      </ingredients>
+      <specialProducts>
+        <li>Smelted</li>
+      </specialProducts>
+      <fixedIngredientFilter>
+        <thingDefs>
+          <li>Aq_MetalSlag</li>
+          <li>Aq_SpacerSlag</li>
+          <li>Aq_MedicalSlag</li>
+        </thingDefs>
+      </fixedIngredientFilter>
+      <defaultIngredientFilter>
+        <thingDefs>
+          <li>Aq_MetalSlag</li>
+          <li>Aq_SpacerSlag</li>
+          <li>Aq_MedicalSlag</li>
+        </thingDefs>
+      </defaultIngredientFilter>
+    </RecipeDef>
+
+<p>A recipe can be made for a single resource or several, but always with the specialProducts field in order to work.</p>
+
 <p>(to be continued...)</p>
