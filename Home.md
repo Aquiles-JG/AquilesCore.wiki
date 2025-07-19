@@ -4,7 +4,7 @@ Welcome to the AquilesCore wiki!
 **AquilesCore** is a framework I created for my mods, but hopefully it could also help other modders with their own creations.
 ## Here are the features included:
 ### **Fuel UI**
-A new UI for any refuelable building (vanilla or modded) that allows to choose a particular fuel and provides extra information, like a icon of what is fueling the building at that moment or some QoL improvements like the possibility of reducing the search radius for performance or setting a lower limit to force refuelling before the fuel is completely spent. Convenient for power buildings, for example.
+A new UI for any refuelable building (vanilla or modded) that allows to choose a particular fuel and provides extra information, like an icon of what is fueling the building at that moment or some QoL improvements like the possibility of reducing the search radius for performance or setting a lower limit to force refuelling before the fuel is completely spent. Convenient for power buildings, for example.
 
 <img width="215" height="165" alt="FuelUI" src="https://github.com/user-attachments/assets/7f006206-1516-4d4f-ac91-788087ba4998" />
 <p>NOTE: The blue background is from the RimThemes mod.</p>
@@ -24,4 +24,10 @@ An optional new statBase for anything you might use as fuel, because it shoudln'
 
 `</Operation>`
 <p>Working together with the Fuel UI it will provide more extra information. Resources with a FuelPower higher than 1 will be highlighted in green (see picture above) or if lower than 1, they will be shown in red.</p>
+
+### **MouseOver Utility**
+Anywhere your mouse pointer might be, it will tell the exact coordinates on the lower left corner of the screen.
+
+<img width="250" height="243" alt="MouseOver" src="https://github.com/user-attachments/assets/a2bec13b-cf1a-4b4a-bfec-8329d3dfcd51" />
+
 <p>(to be continued...)</p>
