@@ -196,6 +196,9 @@
 
 <p>The conditions set here are self-explanatory. Note that the < guaranteeFirstProduct > is commented out because "False" is the default value. It is here only for the benefit of the example. After setting up the resource, the next step is to create a proper recipe, always with a < specialProducts > field in order to work.</p>
 
+### **WorkTypes (Fishing)**
+<p>Not really a feature, but a personal preference. Before Odyssey, I was used to play with fishing mods that created a new Worktype for catching fish. Unfortunately, the DLC considers it as a hunting job. No more! If Odyssey DLC is loaded, Fishing will appear in the workTab as an independent job, at the end of the queue.</p>
+
 ### **Xenotype Restrictions**
 <p>A modExtension that forbids apparel for any xenotype not present in the list. Other xenotypes can carry or haul the apparel but not wear it. Here is an example from Rimworld Races-Dwarves mod:</p>
 
@@ -226,4 +229,4 @@
        </li>
      </modExtensions>
 
-<p>Note that the < overridenSpawnedParts > is commented out but present just for explanatory purposes. In this particular case, Elves don't have custom organs.</p>
+<p>The < overridenSpawnedParts > is commented out, but present just for explanatory purposes. In this particular case, Elves don't have custom organs.</p>
