@@ -10,7 +10,7 @@
 <p>In vanilla, beauty moves in a scale of 4(+/-), but the opinion offset is capped at 2. Now it is uncapped at 3(+/-), so the limits for opinion offsets are set in 60/-60. In addition, ugly pawns won't hate each other. The opinion offset between ugly pawns is always zero, no matter the negative value. Convenient for certain xenotypes.</p>
 
 ### **Biome Condition**
-<p>A modExtension that allows to tweak the mineableScatterCommonality of ores and stones in each biome separately. Also, it can restrict the resource to tiles with special features like coasts or caves. If the final value for a biome is ≤0, it won't spawn at all. For example, in Aquiles Alchemy coral reefs are impossible to find in cold biomes and only spawn in coastal tiles.
+<p>A modExtension that allows to tweak the < mineableScatterCommonality > of ores and stones in each biome separately. Also, it can restrict the resource to tiles with special features like coasts or caves. If the final value for a biome is ≤0, it won't spawn at all. For example, in Aquiles Alchemy coral reefs are impossible to find in cold biomes and only spawn in coastal tiles.
 
     <ThingDef ParentName="RockBase">
       <defName>Aq_MineableCoral</defName>
@@ -62,7 +62,7 @@
        </value>
        </Operation>
 
-<p>Working together with the Fuel UI it will provide more information. Resources with a FuelPower higher than 1 will be highlighted in green (see picture below) or if lower than 1, they will be shown in red.</p>
+<p>Working together with the new Fuel UI it will provide more information. Resources with a FuelPower higher than 1 will be highlighted in green (see picture below) or if lower than 1, they will be shown in red.</p>
 
 ### **Fuel UI**
 <p>A new UI for any refuelable building (vanilla or modded) that allows to choose a particular fuel and provides extra information, like an icon of what is fueling the building at that moment or some QoL improvements like the possibility of reducing the search radius for better performance or setting a lower limit to force refuelling before it is completely spent. Convenient for crucial power buildings, for example.</p>
@@ -71,7 +71,7 @@
 <p>NOTE: The blue background is from RimThemes mod.</p>
 
 ### **IngredientValueGetter_Mass**
-<p>A IngredientValueGetterClass that allows recipes to count the total mass of ingredients instead of nutrition or a thing count. Especially indicated for bulk recipes in cooking or cremation. Here is an example from Aquiles Alchemy to cremate all kinds of corpses into compost:</p>
+<p>A custom < IngredientValueGetterClass > that allows recipes to count the total mass of ingredients instead of nutrition or a thing count. Especially indicated for bulk recipes in cooking or cremation. Here is an example from Aquiles Alchemy to cremate all kinds of corpses into compost:</p>
 
     <RecipeDef ParentName="Aq_CremateBase">
       <defName>Aq_CompostCorpse</defName>
@@ -115,6 +115,19 @@
 <p>Anywhere your mouse pointer might be, it will tell the exact coordinates on the lower left corner of the screen. A little QoL feature.</p>
 
 <img width="640" height="335" alt="MouseOver" src="https://github.com/user-attachments/assets/a2bec13b-cf1a-4b4a-bfec-8329d3dfcd51" />
+
+### **PlaceWorkers**
+<p>AquilesCore provides custom placeWorkers classes to specify where and how buildings can be placed. The first allows the construction on the ocean, and only there. PlaceWorkers need to be linked through the < placeWorkers > tag of the building, like so:</p>
+
+     <placeWorkers>
+       <li>AquilesCore.PlaceWorker_OnOceanWater</li>
+     </placeWorkers>
+
+<p>A second placeWorker forces a minimum separation of five tiles between identical buildings [same ThingDef]. Normally useful for avoiding exploits. For example, in the Rimworld Cooking Redux mod, shellfish traps must be separated from each other. Like in the previous case, must be linked through the < placeWorkers > tag.</p>
+
+     <placeWorkers>
+       <li>AquilesCore.PlaceWorker_PreventPlacingNearIdenticalBuildings</li>
+     </placeWorkers>
 
 ### **Prevents Infestation**
 <p> A modExtension that will make any terrain impervious to infestations or any other event that uses the vanilla infestation mechanic. Especially indicated for vault floors. Just add the following to a TerrainDef:</p>
