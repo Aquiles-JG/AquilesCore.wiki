@@ -106,7 +106,7 @@
       <allowMixingIngredients>true</allowMixingIngredients>
 
 ### **MouseOver Utility**
-<p>Anywhere your mouse pointer might be, it will tell the exact coordinates on the lower left corner of the screen. A little QoL feature.</p>
+<p>Anywhere your mouse pointer might be, it will tell the exact coordinates on the lower left corner of the screen. A little QoL feature activated by default.</p>
 
 <img width="640" height="335" alt="MouseOver" src="https://github.com/user-attachments/assets/a2bec13b-cf1a-4b4a-bfec-8329d3dfcd51" />
 
