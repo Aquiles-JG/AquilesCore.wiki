@@ -160,7 +160,7 @@
 <p>In the case of harvesting plants or trees with this modExtension enabled, it needs to be fully grown (100%) for SecondaryYields to take effect.</p>
 
 ### **Smeltable Extension**
-<p> A modExtension that allows multiple products when smelting a resource. The yield is randomly selected from a list where a first mandatory product can be set. Useful for slags or ore smelting. First, the resource must have a smeltProducts field to provide a list of possible yields and also a modExtensions to set the conditions. Here is an example from Aquiles Alchemy, a warwalker slag that can be found in debris or deconstructing some ancient junk:</p>
+<p> A modExtension that allows multiple products when smelting a resource. The yield is randomly selected from a list where a first mandatory product can be set. Useful for slags or ore smelting. First, the resource must have a < smeltProducts > field to provide a list of possible yields and also a modExtensions to set the conditions. Here is an example from Aquiles Alchemy, a warwalker slag that can be found in debris or deconstructing some ancient junk:</p>
 
     <ThingDef ParentName="ChunkBase">
       <defName>Aq_SpacerSlag</defName>
@@ -194,7 +194,7 @@
       </modExtensions>
     </ThingDef>
 
-<p>The conditions set here are self-explanatory. Note that the guaranteeFirstProduct is commented out because "False" is the default value. It is here only for the benefit of the example. After setting up the resource, the next step is to create a proper recipe, always with a specialProducts field in order to work.</p>
+<p>The conditions set here are self-explanatory. Note that the < guaranteeFirstProduct > is commented out because "False" is the default value. It is here only for the benefit of the example. After setting up the resource, the next step is to create a proper recipe, always with a < specialProducts > field in order to work.</p>
 
 ### **Xenotype Restrictions**
 <p>A modExtension that forbids apparel for any xenotype not present in the list. Other xenotypes can carry or haul the apparel but not wear it. Here is an example from Rimworld Races-Dwarves mod:</p>
