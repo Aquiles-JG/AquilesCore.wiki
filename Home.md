@@ -70,6 +70,44 @@
 <img width="640" height="335" alt="FuelUI" src="https://github.com/user-attachments/assets/7f006206-1516-4d4f-ac91-788087ba4998" />
 <p>NOTE: The blue background is from RimThemes mod.</p>
 
+### **HediffRemover**
+<p>A custom < IngestionOutcomeDoer > that can be set to remove health hediffs or at least reduce the severity to buy some time for the pawn. In the first case, it allows the elimination of hediffs that don't build up with the pass of time, like catatonic breakdowns. To balance, you can set a temporary side effect. For example, in the Rimworld Races-Elves mod, there is a restoration balm that removes a catatonic condition at the expenses of giving a mild side effect for a little more than a day:
+
+     <ThingDef ParentName="Aq_ElvendomDrugBase">
+       <defName>Aq_RestorationBalm</defName> 
+       <label>restoration balm</label>
+       <description>A balsamic ointment made by the Elves that can revive someone catatonic. It causes some mild side effects though.</description>
+       <graphicData>
+         <texPath>Things/Item/Drug/RestorationBalm</texPath>
+         <graphicClass>Graphic_StackCount</graphicClass>
+       </graphicData>
+       <statBases>
+         <MarketValue>320</MarketValue>
+       </statBases>
+       <socialPropernessMatters>false</socialPropernessMatters>
+       <rotatable>false</rotatable>		
+       <ingestible>
+         <outcomeDoers>
+         <li Class="HediffRemover.IngestionOutcomeDoer_RemoveHediff">
+           <hediffToRemove>CatatonicBreakdown</hediffToRemove>
+         </li>
+         <li Class="IngestionOutcomeDoer_GiveHediff">
+           <hediffDef>Aq_MindConfusion</hediffDef>
+           <severity>1.0</severity>
+         </li>
+         </outcomeDoers>
+       </ingestible>
+       <descriptionHyperlinks>
+         <HediffDef>Aq_MindConfusion</HediffDef>
+       </descriptionHyperlinks>
+       <comps>
+         <li Class="CompProperties_Drug">
+           <addictiveness>0</addictiveness>
+           <listOrder>3587</listOrder>
+         </li>
+       </comps>
+     </ThingDef>
+
 ### **IngredientValueGetter_Mass**
 <p>A custom < IngredientValueGetterClass > that allows recipes to count the total mass of ingredients instead of nutrition or a thing count. Especially indicated for bulk recipes in cooking or cremation. Here is an example from Aquiles Alchemy to cremate all kinds of corpses into compost:</p>
 
