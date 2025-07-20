@@ -212,3 +212,18 @@
        </li>
      </modExtensions>
      </ThingDef>
+
+<p>Another use of XenotypeRestriction is to create custom organs for some xenotypes. Even a new type of blood. Just add the modExtension to the desired XenotypeDef. For obvious reasons, every new organ or bloodpack will need its own ThingDef. Here is an example from Rimworld Races-Elves. Elves and Dark Elves bleed a special kind of blood that can be harvested the same as hemogen.</p>
+
+     <modExtensions>
+       <li Class="XenotypeRestrictions.XenotypeExtension">
+       <!--overridenSpawnedParts>
+         <li>
+           <key>Lung</key><value>CustomLung</value>
+         </li>
+       </overridenSpawnedParts-->
+       <customHemogenPack>DE_Blood</customHemogenPack>
+       </li>
+     </modExtensions>
+
+<p>Note that the < overridenSpawnedParts > is commented out just for explanatory purposes. In this particular case, Elves don't have custom organs.</p>
