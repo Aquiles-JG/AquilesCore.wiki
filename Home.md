@@ -108,6 +108,48 @@
        </comps>
      </ThingDef>
 
+<p>A second possibility is to use HediffRemover to create drugs to fight infectious diseases, e.g. plague. HediffRemover will reduce the severity of the illness by a fixed amount, helping the pawn to fight it. In case the severity reaches zero, the Immunity Gained hediff will appear and the condition will be done. To avoid exploits, like taking several doses in a row, it comes with a 8 hour cooldown, like modern-day antiobiotics, and a recovering hediff if the disease is defeated while the effect is still on the bloodstream. Here is an example of the Rimworld Races-Elves, but on the dark elves side:</p>
+
+     <ThingDef ParentName="Aq_UnderdarkDrugBase">
+       <defName>Aq_PlagueVenom</defName>
+       <label>anti-plague venom</label>
+       <description>A venom for fighting plague outbreaks, if it's not too late. Need to wait 8 hours for taking another dose.</description>
+       <graphicData>
+         <texPath>Things/Item/Drug/PlagueVenom</texPath>
+         <graphicClass>Graphic_Single</graphicClass>
+       </graphicData>
+       <statBases>
+         <MarketValue>315</MarketValue>
+       </statBases>
+       <socialPropernessMatters>false</socialPropernessMatters>
+       <rotatable>false</rotatable>
+       <ingestible>
+       <outcomeDoers>
+         <li Class="HediffRemover.IngestionOutcomeDoer_Immunity">
+           <hediffToRemove>Plague</hediffToRemove>
+           <severityToReduce>0.2</severityToReduce>
+           <immunityHediff>
+             <hediff>VenomTreated</hediff>
+             <durationHours>8</durationHours>
+           </immunityHediff>
+           <recoveringHediff>
+             <hediff>Aq_Convalescent</hediff>
+             <durationHours>18</durationHours>
+           </recoveringHediff>
+         </li>
+       </outcomeDoers>
+       </ingestible>
+       <comps>
+         <li Class="CompProperties_Drug">
+         <listOrder>3588</listOrder>
+         <overdoseSeverityOffset>
+           <min>0.01</min>
+           <max>0.03</max>
+         </overdoseSeverityOffset>
+         </li>
+       </comps>
+     </ThingDef>
+
 ### **IngredientValueGetter_Mass**
 <p>A custom < IngredientValueGetterClass > that allows recipes to count the total mass of ingredients instead of nutrition or a thing count. Especially indicated for bulk recipes in cooking or cremation. Here is an example from Aquiles Alchemy to cremate all kinds of corpses into compost:</p>
 
