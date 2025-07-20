@@ -226,4 +226,4 @@
        </li>
      </modExtensions>
 
-<p>Note that the < overridenSpawnedParts > is commented out just for explanatory purposes. In this particular case, Elves don't have custom organs.</p>
+<p>Note that the < overridenSpawnedParts > is commented out but present just for explanatory purposes. In this particular case, Elves don't have custom organs.</p>
