@@ -16,24 +16,7 @@
       <defName>Aq_MineableCoral</defName>
       <label>coral reef</label>
       <description>Rock containing bits of coral colonies.</description>
-      <graphicData>
-        <texPath>Things/Building/Linked/RockFlecked_Atlas</texPath>
-        <graphicClass>Graphic_Single</graphicClass>
-        <shaderType>CutoutComplex</shaderType>
-        <color>(252,90,80)</color>
-        <colorTwo>(97,125,72)</colorTwo>
-      </graphicData>
-      <statBases>
-        <MaxHitPoints>1200</MaxHitPoints>
-      </statBases>
-      <building>
-        <isResourceRock>true</isResourceRock>
-        <mineableThing>Aq_RoughCoral</mineableThing>
-        <mineableYield>40</mineableYield>
-        <mineableScatterCommonality>0.02</mineableScatterCommonality>
-        <mineableScatterLumpSizeRange>3~6</mineableScatterLumpSizeRange>
-        <veinMineable>true</veinMineable>
-      </building>
+      [...]
       <modExtensions>
         <li Class="BiomeCondition.MineableExtension">
             <adjustToMineableScatterCommonality>
@@ -77,15 +60,7 @@
        <defName>Aq_RestorationBalm</defName> 
        <label>restoration balm</label>
        <description>A balsamic ointment made by the Elves that can revive someone catatonic. It causes some mild side effects though.</description>
-       <graphicData>
-         <texPath>Things/Item/Drug/RestorationBalm</texPath>
-         <graphicClass>Graphic_StackCount</graphicClass>
-       </graphicData>
-       <statBases>
-         <MarketValue>320</MarketValue>
-       </statBases>
-       <socialPropernessMatters>false</socialPropernessMatters>
-       <rotatable>false</rotatable>		
+       [...]	
        <ingestible>
          <outcomeDoers>
          <li Class="HediffRemover.IngestionOutcomeDoer_RemoveHediff">
@@ -97,15 +72,7 @@
          </li>
          </outcomeDoers>
        </ingestible>
-       <descriptionHyperlinks>
-         <HediffDef>Aq_MindConfusion</HediffDef>
-       </descriptionHyperlinks>
-       <comps>
-         <li Class="CompProperties_Drug">
-           <addictiveness>0</addictiveness>
-           <listOrder>3587</listOrder>
-         </li>
-       </comps>
+      [...]
      </ThingDef>
 
 <p>A second possibility is to use HediffRemover to create drugs to fight infectious diseases, e.g. plague. HediffRemover will reduce the severity of the illness by a fixed amount, helping the pawn to fight it. In case the severity reaches zero, the Immunity Gained hediff will appear and the condition will be done. To avoid exploits, like taking several doses in a row, it comes with a 8 hour cooldown, like modern-day antiobiotics, and a recovering hediff if the disease is defeated while the effect is still on the bloodstream. Here is an example of the Rimworld Races-Elves, but on the dark elves side:</p>
@@ -114,16 +81,7 @@
        <defName>Aq_PlagueVenom</defName>
        <label>anti-plague venom</label>
        <description>A venom for fighting plague outbreaks, if it's not too late. Need to wait 8 hours for taking another dose.</description>
-       <graphicData>
-         <texPath>Things/Item/Drug/PlagueVenom</texPath>
-         <graphicClass>Graphic_Single</graphicClass>
-       </graphicData>
-       <statBases>
-         <MarketValue>315</MarketValue>
-       </statBases>
-       <socialPropernessMatters>false</socialPropernessMatters>
-       <rotatable>false</rotatable>
-       <ingestible>
+       [...]
        <outcomeDoers>
          <li Class="HediffRemover.IngestionOutcomeDoer_Immunity">
            <hediffToRemove>Plague</hediffToRemove>
@@ -138,58 +96,14 @@
            </recoveringHediff>
          </li>
        </outcomeDoers>
-       </ingestible>
-       <comps>
-         <li Class="CompProperties_Drug">
-         <listOrder>3588</listOrder>
-         <overdoseSeverityOffset>
-           <min>0.01</min>
-           <max>0.03</max>
-         </overdoseSeverityOffset>
-         </li>
-       </comps>
+      [...]
      </ThingDef>
 
 ### **IngredientValueGetter_Mass**
-<p>A custom < IngredientValueGetterClass > that allows recipes to count the total mass of ingredients instead of nutrition or a thing count. Especially indicated for bulk recipes in cooking or cremation. Here is an example from Aquiles Alchemy to cremate all kinds of corpses into compost:</p>
+<p>A custom < IngredientValueGetterClass > that allows recipes to count the total mass of ingredients instead of nutrition or a thing count. Especially indicated for bulk recipes in cooking or cremation. Just make sure to include these two fields in the RecipeDef:</p>
 
-    <RecipeDef ParentName="Aq_CremateBase">
-      <defName>Aq_CompostCorpse</defName>
-      <label>burn corpse for compost</label>
-      <description>Cremate a corpse into compost.</description>
-      <allowMixingIngredients>true</allowMixingIngredients>
       <ingredientValueGetterClass>AquilesCore.IngredientValueGetter_Mass</ingredientValueGetterClass>
-      <ingredients>
-      <li>
-        <filter>
-          <categories>
-            <li>Corpses</li>
-          </categories>
-        </filter>
-        <count>50</count>
-      </li>
-      </ingredients>
-      <products>
-        <RawCompost>5</RawCompost>
-      </products>
-      <fixedIngredientFilter>
-        <categories>
-          <li>Corpses</li>
-        </categories>
-        <disallowedCategories>
-          <li>CorpsesMechanoid</li>
-        </disallowedCategories>
-      </fixedIngredientFilter>
-      <defaultIngredientFilter>
-        <categories>
-          <li>CorpsesHumanlike</li>
-        </categories>
-        <specialFiltersToAllow>
-          <li>AllowCorpsesColonist</li>
-          <li>AllowCorpsesStranger</li>
-        </specialFiltersToAllow>
-      </defaultIngredientFilter>
-    </RecipeDef>
+      <allowMixingIngredients>true</allowMixingIngredients>
 
 ### **MouseOver Utility**
 <p>Anywhere your mouse pointer might be, it will tell the exact coordinates on the lower left corner of the screen. A little QoL feature.</p>
