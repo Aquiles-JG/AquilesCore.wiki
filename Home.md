@@ -71,7 +71,7 @@
 <p>NOTE: The blue background is from RimThemes mod.</p>
 
 ### **HediffRemover**
-<p>A custom < IngestionOutcomeDoer > that can be set to remove health hediffs or at least reduce the severity to buy some time for the pawn. In the first case, it allows the elimination of hediffs that don't build up with the pass of time, like catatonic breakdowns. To balance, you can set a temporary side effect. For example, in the Rimworld Races-Elves mod, there is a restoration balm that removes a catatonic condition at the expenses of giving a mild side effect for a little more than a day:
+<p>A custom < IngestionOutcomeDoer > that can be set to remove health hediffs or at least reduce the severity to buy some time for the pawn. In the first case, it allows the elimination of hediffs that don't build up with the pass of time, like catatonic breakdowns. For balance, you can set a temporary side effect. For example, in the Rimworld Races-Elves mod, there is a balm that removes a catatonic condition at the expenses of giving a mild side effect for a little more than a day:
 
      <ThingDef ParentName="Aq_ElvendomDrugBase">
        <defName>Aq_RestorationBalm</defName> 
