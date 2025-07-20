@@ -53,8 +53,8 @@
 <img width="640" height="335" alt="FuelUI" src="https://github.com/user-attachments/assets/7f006206-1516-4d4f-ac91-788087ba4998" />
 <p>NOTE: The blue background is from RimThemes mod.</p>
 
-### **HediffRemover**
-<p>A custom < IngestionOutcomeDoer > that can be set to remove health hediffs or at least reduce the severity to buy some time for the pawn. In the first case, it allows the elimination of hediffs that don't build up with the pass of time, like catatonic breakdowns. For balance, you can set a temporary side effect. For example, in the Rimworld Races-Elves mod, there is a balm that removes a catatonic condition at the expenses of giving a mild side effect for a little more than a day:
+### **Hediff Remover**
+<p>A custom < IngestionOutcomeDoer > that can be set to remove health hediffs or at least reduce the severity to buy some time for the pawn. In the first case, it allows the elimination of hediffs that don't build up with the pass of time, like catatonic breakdowns. For balance reasons, you can set a temporary side effect. For example, in the Rimworld Races-Elves mod, there is a balm that removes a catatonic condition at the expenses of giving a mild side effect for a little more than a day:
 
      <ThingDef ParentName="Aq_ElvendomDrugBase">
        <defName>Aq_RestorationBalm</defName> 
@@ -99,7 +99,7 @@
       [...]
      </ThingDef>
 
-### **IngredientValueGetter_Mass**
+### **IngredientValueGetterClass (Mass)**
 <p>A custom < IngredientValueGetterClass > that allows recipes to count the total mass of ingredients instead of nutrition or a thing count. Especially indicated for bulk recipes in cooking or cremation. Just make sure to include these two fields in the RecipeDef:</p>
 
       <ingredientValueGetterClass>AquilesCore.IngredientValueGetter_Mass</ingredientValueGetterClass>
@@ -130,6 +130,34 @@
          <li Class="AquilesCore.PreventsInfestation"></li>
      </modExtensions>
 <p>NOTE: It will only protect the tile covered by that floor. The infestation could still be triggered by adjacent non-protected tiles.</p>
+
+### **Secondary Yields**
+<p>A modExtension that allows the possibility of a random dual yield either mining or harvesting plants. If the list consists of more than one item, the game will randomly pick one. The same happens if a category is stated. Here is an example from Aquiles Alchemy for mining granite:</p>
+
+     <Operation Class="PatchOperationAddModExtension"
+     <xpath>Defs/ThingDef[@Name="GraniteBase"]</xpath>
+     <value>
+       <li Class="SecondaryYields.MineableExtension">
+       <chanceToSpawnSecondaryOutput>0.05</chanceToSpawnSecondaryOutput>
+       <yieldOutputThings>
+         <li>
+           <thingDef>Aq_Bauxite</thingDef>
+           <quantityRange>1~3</quantityRange>
+         </li>
+         <li>
+           <thingDef>Aq_Cassiterite</thingDef>
+           <quantityRange>1~3</quantityRange>
+         </li>
+         <li>
+           <thingCategory>Aq_UncutGemstones</thingCategory>
+           <quantityRange>1~3</quantityRange>
+         </li>
+       </yieldOutputThings>
+       </li>
+     </value>
+     </Operation>
+
+<p>In the case of harvesting plants or trees, it needs to be fully grown (100%) for SecondaryYields to take effect.</p>
 
 ### **Smeltable Extension**
 <p> A modExtension that allows multiple products when smelting a resource. The yield is randomly selected from a list where a first mandatory product can be set. Useful for slags or ore smelting. First, the resource must have a smeltProducts field to provide a list of possible yields and also a modExtensions to set the conditions. Here is an example from Aquiles Alchemy, a warwalker slag that can be found in debris or deconstructing some ancient junk:</p>
