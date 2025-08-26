@@ -35,8 +35,8 @@
       </modExtensions>
     </ThingDef>
 
-### **Building (CompProperties_AwakeableGolem)**
-<p>A custom Comps that allows a building to awake (summon) a creature. The ritual will consume the building but the animal will spawn as a member of the colony. The pawn chosen for the task will be immediately bond to the creature. It was made for AquilesAlchemy mod to awake a golem statue, but it can be used to summon anything. Here is an example:</p>
+### **Building (awakeable)**
+<p>A custom comps that allows a building to awake (summon) a creature. The ritual will consume the building but the animal will spawn as a member of the colony. The pawn chosen for the task will be immediately bond to the creature. It was made for AquilesAlchemy mod to awake a golem statue, but it can be used to summon anything. Here is an example:</p>
 
      <comps>
      <li Class="AquilesCore.CompProperties_AwakeableGolem">
