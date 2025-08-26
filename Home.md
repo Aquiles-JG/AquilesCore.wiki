@@ -35,6 +35,17 @@
       </modExtensions>
     </ThingDef>
 
+### **Building (CompProperties_AwakeableGolem)**
+<p>A custom Comps that allows a building to awake (summon) a creature. The ritual will consume the building but the animal will spawn as a member of the colony. The pawn selected will be immediately bond to the creature. It was made for AquilesAlchemy mod to awake a golem statue, but it can be used to summon any animal. Here is an example:</p>
+
+     <li Class="AquilesCore.CompProperties_AwakeableGolem">
+        <PawnKindDef>Aq_FleshGolem</PawnKindDef>
+        <minIntellectualSkill>10</minIntellectualSkill> 
+        <IconLabel>GolemIconLabel</IconLabel>
+        <IconDesc>GolemIconDesc</IconDesc>
+        <IconPath>UI/Gizmos/Awake</IconPath>
+     </li>
+
 ### **Fuel Power**
 <p>An optional new statBases for anything you might use as fuel, because it shouldn't be the same to fuel a furnace with wood or chemfuel, for instance. It is a multiplier to make some fuels last longer. It can be patched into vanilla resources or directly into new modded ones. Here is an example:</p>
 
@@ -195,9 +206,6 @@
     </ThingDef>
 
 <p>The conditions set here are self-explanatory. Note that the < guaranteeFirstProduct > is commented out because "False" is the default value. It is here only for the benefit of the example. After setting up the resource, the next step is to create a proper recipe, always with a < specialProducts > field in order to work.</p>
-
-### **WorkTypes (Fishing)**
-<p>Not really a feature, but a personal preference. Before Odyssey, I was used to play with fishing mods that created a new WorkType for catching fishes. Unfortunately, the DLC considers it as a hunting job. No more! If Odyssey DLC is loaded, fishing will appear in the WorkTab as an independent task, at the end of the queue. It is only XML, so it is easily removable.</p>
 
 ### **Xenotype Restrictions**
 <p>A modExtension that forbids apparel for any xenotype not present in the list. Other xenotypes can carry or haul the apparel but not wear it. Here is an example from Rimworld Races-Dwarves mod:</p>
