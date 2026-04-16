@@ -48,6 +48,21 @@
      </li>
      </comps>
 
+### **DestroyOnTerrainChange**
+<p>A modExtension that allows the immediate destruction of buildings if the terrain under it is not longer valid. For example, in Aquiles Alchemy you can build ice holes only on frozen terrains, like ice or thin ice, so it will be destroyed as soon as the ice melts. A custom text can be added for the warning message.
+
+    <ThingDef ParentName="BuildingBase">
+      <defName>Aq_IceHole</defName>
+      <label>ice hole</label>
+      <description>A hole on a frozen surface, used to cut ice blocks.</description>
+      [...]
+      <modExtensions>
+         <li Class="AquilesCore.DestroyOnTerrainChangeExtension">
+            <destroyMessageKey>AA.IceHoleDestroyed</destroyMessageKey>
+         </li>
+      </modExtensions>
+    </ThingDef>
+
 ### **Fuel Power**
 <p>An optional new statBases for anything you might use as fuel, because it shouldn't be the same to fuel a furnace with wood or chemfuel, for instance. It is a multiplier to make some fuels last longer. It can be patched into vanilla resources or directly into new modded ones. Here is an example:</p>
 
