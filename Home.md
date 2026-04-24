@@ -48,7 +48,7 @@
      </li>
      </comps>
 
-### **Building (Linkable)**
+### **Building (FacilityJobBonus)**
 <p>A custom comps that allows a linkable to provide a boost for the pawn working at the building connected to it. It inherits from the vanilla CompProperties_Facility, so it also permits to give a bonus for the Workspeed factor of the building, like any regular linkable. Here is an example for the fishing bait box from Aquiles Alchemy. The < statOffsets > is commented out, but present just for explanatory purposes:</p>
      
      <comps>
