@@ -48,6 +48,24 @@
      </li>
      </comps>
 
+### **Building (Linkable)**
+<p>A custom comps that allows a linkable to provide a boost for the pawn using the building connected to it. It inherits from the vanilla CompProperties_Facility, so it also allows to give a bonus for the Workspeed factor of the building, like a regular linkable. Here is an example for the fishing bait box from Aquiles Alchemy:</p>
+
+     <comps>
+     <li Class="AquilesCore.CompProperties_FacilityJobBonus">
+        <jobStatBonuses>
+	   <li>
+	      <jobDef>Fish</jobDef>
+	         <statOffsets>
+		    <FishingSpeed>0.1</FishingSpeed>
+	         </statOffsets>
+	   </li>
+	</jobStatBonuses>
+	<maxDistance>5</maxDistance>
+	<maxSimultaneous>2</maxSimultaneous>
+     </li>
+     </comps>
+
 ### **DestroyOnTerrainChange**
 <p>A modExtension that allows the immediate destruction of buildings if the terrain under it is not longer valid. For example, in Aquiles Alchemy you can build ice holes only on frozen terrains, like ice or thin ice, so it will be destroyed as soon as the ice melts. A message key can be added for the warning text.
 
