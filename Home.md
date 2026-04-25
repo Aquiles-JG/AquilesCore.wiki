@@ -57,7 +57,8 @@
 	      <li>
 	      <jobDef>Fish</jobDef>
 	         <statOffsets>
-		       <FishingSpeed>0.1</FishingSpeed>
+		       <FishingSpeed>0.075</FishingSpeed>
+               <FishingYield>0.05</FishingYield>
 	         </statOffsets>
 	      </li>
 	      </jobStatBonuses>
