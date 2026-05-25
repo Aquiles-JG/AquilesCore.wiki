@@ -182,8 +182,9 @@
 <p>NOTE: It will only protect the tile covered by that floor. The infestation could still be triggered by adjacent non-protected tiles.</p>
 
 ### **Regeneration**
-<p>A custom hediff comps that allows to heal, cure scars, even regenerate missing limbs. Especially indicated for creating all kinds of medical items, like ointments, philters and potions. For example, in Rimworld Races: Elves mod, the aloe balm can remove scars:</p>
+<p>A custom hediff comps that allows to heal, cure scars, even regenerate missing limbs. Especially indicated for creating all kinds of medical items, like ointments, philters and potions. For example, in Rimworld Races: Elves mod, the aloe balm can remove scars. Just add the following to your HediffDef:</p>
 
+      <comps>
       <li Class="AquilesCore.HediffCompProperties_Regen">
         <regenHoursMin>5</regenHoursMin>
         <regenHoursMax>6</regenHoursMax>
@@ -192,6 +193,7 @@
         <cureScars>true</cureScars>
         <includeBrainScar>false</includeBrainScar>
       </li>
+      </comps>
 
 ### **Resource Readout**
 <p>The resource readout is saved with the savefile, so it remembers which categories are already open when you load the colony.</p>
