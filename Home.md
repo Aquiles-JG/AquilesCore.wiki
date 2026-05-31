@@ -199,12 +199,12 @@
 <p>The resource readout is saved with the savefile, so it remembers which categories are already open when you load the colony.</p>
 
 ### **Secondary Yields**
-<p>A modExtension that allows the possibility of a random dual yield either mining or harvesting plants. If the list consists of more than one item, the game will randomly pick one. The same happens if a category is stated. Here is an example from Aquiles Alchemy for mining granite:</p>
+<p>A modExtension that allows the possibility of a random dual yield either mining, harvesting or butchering jobs. If the list consists of more than one item, the game will randomly pick one. The same happens if a category is stated. Here is an example from Aquiles Alchemy for mining granite:</p>
 
      <Operation Class="PatchOperationAddModExtension"
      <xpath>Defs/ThingDef[@Name="GraniteBase"]</xpath>
      <value>
-       <li Class="SecondaryYields.MineableExtension">
+       <li Class="AquilesCore.SecondaryYieldsExtension">
        <chanceToSpawnSecondaryOutput>0.05</chanceToSpawnSecondaryOutput>
        <yieldOutputThings>
          <li>
