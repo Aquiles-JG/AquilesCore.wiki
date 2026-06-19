@@ -7,7 +7,7 @@
 <p>It always bothered me how little beauty matters in Rimworld, but I tried to stay away from overpowered mods. Now, the beauty of a pawn wil affect the following stats: Social Impact, Negotation Ability, Conversion Power and TradePriceImprovement, but in a balanced way. Every point of beauty will increase (or decrease if negative) as much as one extra point in Social, which is the relevant skill for all four. Therefore, a beautiful pawn (Beauty: 2) with 8 in Social will have the same bonuses as an ordinary pawn (Beauty: 0) with 10 in Social, for example.</p>
 
 > Opinion offset
-<p>In vanilla, beauty moves in a scale of 4(+/-), but the opinion offset is capped at 2. Now it is uncapped at 3(+/-), so the limits for opinion offsets are set in 60/-60. In addition, ugly pawns won't hate each other. The opinion offset between ugly pawns is always zero, no matter the negative value. Convenient for certain xenotypes.</p>
+<p>In vanilla, beauty moves in a scale of 4(+/-), but the opinion offset is capped at 2. Now it is uncapped at 3(+/-), so the limits for opinion offsets are set in 60/-60. In addition, ugly pawns won't hate each other. The opinion offset between ugly pawns is always zero, no matter the negative value. Convenient for certain xenotypes. All these beauty changes can be toggled off in the mod settings.</p>
 
 ### **Biome Condition**
 <p>A modExtension that allows to tweak the < mineableScatterCommonality > of ores and stones in each biome separately. Also, it can restrict the resource to tiles with special features like coasts or caves. If the final value for a biome is ≤0, it won't spawn at all. For example, in Aquiles Alchemy coral reefs are impossible to find in cold biomes and only spawn in coastal tiles.
