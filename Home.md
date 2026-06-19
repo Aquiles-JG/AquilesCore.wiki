@@ -36,7 +36,7 @@
     </ThingDef>
 
 ### **Body Type Modifiers**
-<p>To enhance immersion, Aquiles Core adds balanced stat modifications based on the pawn's body type. Male and Female bodies will remain unchanged, adjusting the capabilities and characteristics of pawns with Hulk, Fat and Thin bodies. Any of these three provide distinct advantages and drawbacks. For example, a fat pawn will move slower than others but hit harder on melee, among other changes. Xenotypes can also be excluded individually using the the mod settings, to improve compatibility with other mods that add body size genes. All these body type changes can be toggled off in the mod settings</p>
+<p>To enhance immersion, Aquiles Core adds balanced stat modifications based on the pawn's body type. Male and Female bodies remain unchanged, adjusting the capabilities and characteristics of pawns with Hulk, Fat and Thin bodies. Any of these three provide distinct advantages and drawbacks. For example, a fat pawn will move slower than others but hit harder on melee, among other changes. Xenotypes can also be excluded individually using the the mod settings, to improve compatibility with other mods that add body size genes. All these body type changes can be toggled off in the mod settings</p>
 
 ### **Building (Awakeable)**
 <p>A custom comps that allows a building to awake (summon) a creature. The ritual will consume the building but the animal will spawn as a member of the colony. The pawn chosen for the task will be immediately bond to the creature. It was made for AquilesAlchemy mod to awake a golem statue, but it can be used to summon anything. Here is an example:</p>
