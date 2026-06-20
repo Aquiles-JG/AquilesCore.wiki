@@ -9,32 +9,6 @@
 > Opinion offset
 <p>In vanilla, beauty moves in a scale of 4(+/-), but the opinion offset is capped at 2. Now it is uncapped at 3(+/-), so the limits for opinion offsets are set in 60/-60. In addition, ugly pawns won't hate each other. The opinion offset between ugly pawns is always zero, no matter the negative value. Convenient for certain xenotypes. All these beauty changes can be toggled off in the mod settings.</p>
 
-### **Biome Condition**
-<p>A modExtension that allows to tweak the < mineableScatterCommonality > of ores and stones in each biome separately. Also, it can restrict the resource to tiles with special features like coasts or caves. If the final value for a biome is ≤0, it won't spawn at all. For example, in Aquiles Alchemy coral reefs are impossible to find in cold biomes and only spawn in coastal tiles.
-
-    <ThingDef ParentName="RockBase">
-      <defName>Aq_MineableCoral</defName>
-      <label>coral reef</label>
-      <description>Rock containing bits of coral colonies.</description>
-      [...]
-      <modExtensions>
-        <li Class="BiomeCondition.MineableExtension">
-            <adjustToMineableScatterCommonality>
-              <TropicalRainforest>0.00975</TropicalRainforest>
-              <TropicalSwamp>0.00975</TropicalSwamp>
-              <AridShrubland>0.013</AridShrubland>
-              <BorealForest>-0.02</BorealForest>
-              <Tundra>-0.02</Tundra>
-              <IceSheet>-0.02</IceSheet>
-              <SeaIce>-0.02</SeaIce>
-              <GlacialPlain MayRequire="Ludeon.RimWorld.Odyssey">-0.02</GlacialPlain>
-            </adjustToMineableScatterCommonality>
-            <onlyCoasts>true</onlyCoasts>
-            <onlyCaves>false</onlyCaves>
-        </li>
-      </modExtensions>
-    </ThingDef>
-
 ### **Body Type Modifiers**
 <p>To enhance immersion, Aquiles Core adds balanced stat modifications based on the pawn's body type. Male and Female bodies remain unchanged, adjusting the capabilities and characteristics of pawns with Hulk, Fat and Thin bodies. Any of these three provide distinct advantages and drawbacks. For example, a fat pawn will move slower than others but hit harder on melee, among other changes. Xenotypes can be excluded individually using the mod settings to improve compatibility with mods that add body size genes. All these body type changes can be toggled off in the mod settings.</p>
 
@@ -116,7 +90,7 @@
        [...]	
        <ingestible>
          <outcomeDoers>
-         <li Class="HediffRemover.IngestionOutcomeDoer_RemoveHediff">
+         <li Class="AquilesCore.IngestionOutcomeDoer_RemoveHediff">
            <hediffToRemove>CatatonicBreakdown</hediffToRemove>
          </li>
          <li Class="IngestionOutcomeDoer_GiveHediff">
@@ -128,7 +102,7 @@
       [...]
      </ThingDef>
 
-<p>A second possibility is to use HediffRemover to create drugs to fight infectious diseases, e.g. plague. HediffRemover will reduce the severity of the illness by a fixed amount, helping the pawn to fight it. In case the severity reaches zero, the Immunity Gained hediff will appear and the condition will be done. To avoid exploits, like taking several doses in a row, it comes with a 8 hour cooldown, like modern-day antiobiotics, and a recovering hediff if the disease is defeated while the effect is still on the bloodstream. Here is an example of the Rimworld Races-Elves, but on the dark elves side:</p>
+<p>A second possibility is to use this hediff remover to create drugs to fight infectious diseases, e.g. plague. It will reduce the severity of the illness by a fixed amount, helping the pawn to fight it. In case the severity reaches zero, the Immunity Gained hediff will appear and the condition will be done. To avoid exploits, like taking several doses in a row, it comes with a 8 hour cooldown, like modern-day antiobiotics, and a recovering hediff if the disease is defeated while the effect is still on the bloodstream. Here is an example of the Rimworld Races-Elves, but on the dark elves side:</p>
 
      <ThingDef ParentName="Aq_UnderdarkDrugBase">
        <defName>Aq_PlagueVenom</defName>
@@ -136,7 +110,7 @@
        <description>A venom for fighting plague outbreaks, if it's not too late. Need to wait 8 hours for taking another dose.</description>
        [...]
        <outcomeDoers>
-         <li Class="HediffRemover.IngestionOutcomeDoer_Immunity">
+         <li Class="AquilesCore.IngestionOutcomeDoer_Immunity">
            <hediffToRemove>Plague</hediffToRemove>
            <severityToReduce>0.2</severityToReduce>
            <immunityHediff>
@@ -157,6 +131,32 @@
 
       <ingredientValueGetterClass>AquilesCore.IngredientValueGetter_Mass</ingredientValueGetterClass>
       <allowMixingIngredients>true</allowMixingIngredients>
+
+### **Mineable Extension**
+<p>A modExtension that allows to tweak the < mineableScatterCommonality > of ores and stones in each biome separately. Also, it can restrict the resource to tiles with special features like coasts or caves. If the final value for a biome is ≤0, it won't spawn at all. For example, in Aquiles Alchemy coral reefs are impossible to find in cold biomes and only spawn in coastal tiles.
+
+    <ThingDef ParentName="RockBase">
+      <defName>Aq_MineableCoral</defName>
+      <label>coral reef</label>
+      <description>Rock containing bits of coral colonies.</description>
+      [...]
+      <modExtensions>
+        <li Class="AquilesCore.MineableExtension">
+            <adjustToMineableScatterCommonality>
+              <TropicalRainforest>0.00975</TropicalRainforest>
+              <TropicalSwamp>0.00975</TropicalSwamp>
+              <AridShrubland>0.013</AridShrubland>
+              <BorealForest>-0.02</BorealForest>
+              <Tundra>-0.02</Tundra>
+              <IceSheet>-0.02</IceSheet>
+              <SeaIce>-0.02</SeaIce>
+              <GlacialPlain MayRequire="Ludeon.RimWorld.Odyssey">-0.02</GlacialPlain>
+            </adjustToMineableScatterCommonality>
+            <onlyCoasts>true</onlyCoasts>
+            <onlyCaves>false</onlyCaves>
+        </li>
+      </modExtensions>
+    </ThingDef>
 
 ### **MouseOver Utility**
 <p>Anywhere your mouse pointer might be, it will tell the exact coordinates on the lower left corner of the screen. A little QoL feature activated by default.</p>
