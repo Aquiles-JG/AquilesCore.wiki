@@ -266,7 +266,7 @@
 
 <p>The conditions set here are self-explanatory. Note that the < guaranteeFirstProduct > is commented out because "False" is the default value. It is here only for the benefit of the example. After setting up the resource, the next step is to create a proper recipe, always with a < specialProducts > field in order to work.</p>
 
-### **Xenotype Restrictions**
+### **Xenotype Extension**
 <p>A modExtension that forbids apparel for any xenotype not present in the list. Other xenotypes can carry or haul the apparel but not wear it. Here is an example from Rimworld Races-Dwarves mod:</p>
 
      <ThingDef ParentName="ArmorSmithableBase">
@@ -275,7 +275,7 @@
      <description>Armor used by the dwarven nobility. A fine full plate riveted in gold. Only Dwarves may wear it.</description>
      [...]
      <modExtensions>
-       <li Class="XenotypeRestrictions.XenotypeExtension">
+       <li Class="AquilesCore.XenotypeExtension">
          <exclusiveXenotypes>
            <li>Aq_Dwarf</li>
          </exclusiveXenotypes>
@@ -283,10 +283,10 @@
      </modExtensions>
      </ThingDef>
 
-<p>Another use of XenotypeRestriction is to create custom organs for some xenotypes. Even a new type of blood. Just add the modExtension to the desired XenotypeDef. For obvious reasons, every new organ or bloodpack will need its own ThingDef. Here is an example from Rimworld Races-Elves. Elves and Dark Elves bleed a special kind of blood that can be harvested the same as hemogen.</p>
+<p>Another use of XenotypeExtension is to create custom organs for some xenotypes. Even a new type of blood. Just add the modExtension to the desired XenotypeDef. For obvious reasons, every new organ or bloodpack will need its own ThingDef. Here is an example from Rimworld Races-Elves. Elves and Dark Elves bleed a special kind of blood that can be harvested the same as hemogen.</p>
 
      <modExtensions>
-       <li Class="XenotypeRestrictions.XenotypeExtension">
+       <li Class="AquilesCore.XenotypeExtension">
        <!--overridenSpawnedParts>
          <li>
            <key>Lung</key><value>CustomLung</value>
