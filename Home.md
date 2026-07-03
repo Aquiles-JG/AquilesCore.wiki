@@ -62,6 +62,9 @@
       </modExtensions>
     </ThingDef>
 
+### **Dropdown Sorting**
+<p>A little QoL feature that sort any dropdown in the Architect menu alphabetically (walls, floors, buildings, etc.). Especially indicated for heavily modded playthroughs and OCD enthusiasts like me.</p>
+
 ### **Fuel Power**
 <p>An optional new statBases for anything you might use as fuel, because it shouldn't be the same to fuel a furnace with wood or chemfuel, for instance. It is a multiplier to make some fuels last longer. It can be patched into vanilla resources or directly into new modded ones. Here is an example:</p>
 
