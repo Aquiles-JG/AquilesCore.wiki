@@ -82,8 +82,7 @@
 ### **Fuel UI**
 <p>A new UI for any refuelable building (vanilla or modded) that allows to choose a particular fuel and provides extra information, like an icon of what is fueling the building at that moment or some QoL improvements like the possibility of reducing the search radius for better performance or setting a lower limit to force refuelling before it is completely spent. Convenient for crucial power buildings, for example.</p>
 
-<img width="640" height="335" alt="FuelUI" src="https://github.com/user-attachments/assets/7f006206-1516-4d4f-ac91-788087ba4998" />
-<p>NOTE: The blue background is from RimThemes mod.</p>
+<img width="360" height="360" alt="FuelUI" src="https://github.com/user-attachments/assets/2093a8f1-d54a-450c-b609-6b2ab118b064" />
 
 ### **Hediff Remover**
 <p>A custom < IngestionOutcomeDoer > that can be set to remove health hediffs or at least reduce the severity to buy some time for the pawn. In the first case, it allows the elimination of hediffs that don't build up with the pass of time, like catatonic breakdowns. For balance reasons, you can set a temporary side effect. For example, in the Rimworld Races-Elves mod, there is a balm that removes a catatonic condition at the expenses of giving a mild side effect for a little more than a day:
