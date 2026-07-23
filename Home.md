@@ -80,7 +80,7 @@
 <p>Working together with the new Fuel UI it will provide more information. Resources with a FuelPower higher than 1 will be highlighted in green (see picture below) or if lower than 1, they will be shown in red.</p>
 
 ### **Fuel UI**
-<p>A new UI for any refuelable building (vanilla or modded) that allows to choose a particular fuel and provides extra information, like an icon of what is fueling the building at that moment or some QoL improvements like the possibility of reducing the search radius for better performance or setting a lower limit to force refuelling before it is completely spent. Convenient for crucial power buildings, for example. The default fuel search radius can be set in the mod settings.</p>
+<p>A new UI for any refuelable building (vanilla or modded) that allows to choose a particular fuel and provides extra information, like an icon of what is fueling the building at that moment or some QoL improvements like the possibility of reducing the search radius for better performance or setting a lower limit to force refuelling before it is completely spent. Convenient for crucial power buildings, for example. This feature can be toggled off in the mod settings, in case you have another mod that provides its own fuel UI. In addition, the default fuel search radius can also be set, if activated.</p>
 
 <img width="360" height="360" alt="FuelUI" src="https://github.com/user-attachments/assets/2093a8f1-d54a-450c-b609-6b2ab118b064" />
 
