@@ -205,6 +205,9 @@
 ### **Resource Readout**
 <p>The resource readout is saved with the savefile, so it remembers which categories are already open when you load the colony.</p>
 
+### **Scenario Parts**
+<p>Aquiles Core adds two optional scenario parts available for the player. The first, "Set Tech Level", allows to choose the colony starting tech level regardless of the scenario, from Neolithic to Archotech. The second, "Start with no research", is self-explanatory. Note: researches picked with the "Start with research" scenario part are still granted, so the player can fully customize the amount of starting techs, if any.</p>
+
 ### **Secondary Yields**
 <p>A modExtension that allows the possibility of a random dual yield either mining, harvesting plants or butchering corpses. If the list consists of more than one item, the game will randomly pick one. The same happens if a category is stated. Here is an example from Aquiles Alchemy for mining granite:</p>
 
